@@ -101,7 +101,7 @@
   export let timeZone: string | undefined = undefined;
   $: timeZone_ = resolvedOptions.timeZone ?? 'utc';
 
-  $: weekInfo = locale_.weekInfo ?? {
+  $: weekInfo = locale_.getWeekInfo() ?? {
     firstDay: DayOfWeek.Monday,
     weekend: [DayOfWeek.Saturday, DayOfWeek.Sunday],
     minimalDays: 1
